@@ -1,0 +1,14 @@
+
+
+Flask
+python-dotenv
+openai
+PyMuPDF
+python-docx
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+scikit-learn
+mlflow
+pytest

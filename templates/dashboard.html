@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard | Knowledge AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <div>
+                <h2>Knowledge AI</h2>
+                <span>Enterprise Assistant</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <a href="/" class="nav-item">
+            <span>⌂</span> Knowledge Assistant
+        </a>
+
+        <a href="/dashboard" class="nav-item active">
+            <span>▥</span> Analytics Dashboard
+        </a>
+
+        <div class="sidebar-bottom">
+            <div class="status-indicator"></div>
+            <div>
+                <strong>System Status</strong>
+                <span>Application online</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / </span>
+                <strong>Analytics Dashboard</strong>
+            </div>
+        </header>
+
+        <div class="workspace">
+
+            <section class="page-heading">
+                <div>
+                    <span class="eyebrow">SYSTEM OVERVIEW</span>
+                    <h1>Analytics Dashboard</h1>
+                    <p>Monitor your document knowledge base and assistant activity.</p>
+                </div>
+
+                <a href="/" class="primary-button link-button">
+                    Open Assistant
+                </a>
+            </section>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">Documents Uploaded</span>
+                    <h2 id="dashDocumentCount">--</h2>
+                    <p>Documents in knowledge base</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Total Questions</span>
+                    <h2 id="dashQueryCount">--</h2>
+                    <p>Questions submitted</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">System Status</span>
+                    <h2 class="stat-online">Online</h2>
+                    <p>Application availability</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">RAG Evaluation</span>
+                    <h2 id="dashEvaluation">Pending</h2>
+                    <p>Awaiting evaluation runs</p>
+                </div>
+            </section>
+
+            <section class="dashboard-panel">
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Documents</h2>
+                        <p>Latest files added to the knowledge base</p>
+                    </div>
+                </div>
+
+                <div id="dashboardDocuments" class="document-list">
+                    <div class="empty-documents">
+                        <p>Document statistics will appear here.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-panel">
+                <div class="section-heading">
+                    <div>
+                        <h2>Experiment Tracking</h2>
+                        <p>Model and retrieval evaluation experiments</p>
+                    </div>
+                </div>
+
+                <div class="experiment-placeholder">
+                    <div class="empty-icon">⌁</div>
+                    <h3>MLflow Experiment Tracking</h3>
+                    <p>
+                        Retrieval configurations, evaluation metrics, and experiment
+                        comparisons will be displayed here after experiments are run.
+                    </p>
+                    <a href="http://127.0.0.1:5001"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="secondary-button">
+                        Open MLflow
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
