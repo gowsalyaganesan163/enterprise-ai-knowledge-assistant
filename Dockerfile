@@ -29,7 +29,7 @@ COPY . .
 RUN mkdir -p data/uploads data/vector_store
 
 # Expose Flask port
-EXPOSE 5000
+EXPOSE 10000
 
 # Start the application
-CMD ["python", "app.py"]
+CMD ["gunicorn", "--bind", "0.0.0.0:10000", "--workers", "1", "--threads", "2", "app:app"]
